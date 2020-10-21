@@ -22,11 +22,10 @@ Feature you want not listed here? Tell us! Simply create a GitHub issue telling 
 ## Releases
 | Version | Change | Status |
 | ------- | ------ | ------ |
-| 1.0.0 | First release | LTS |
+| 1.0.0 | First release | Not Supported |
 | 1.1.0 | Emulator | Full support
 
 ### Key:
 **Full support** - As this is the most recent release, we will be issuing bugfixes, security patches and minor feature updates.  
-**Supported** - For these releases, we will only issue bugfixes and security patches.  
-**LTS (Long Term Support)** - For these releases, only security patches will be issued.  
+**Supported** - For these releases, we will only issue bugfixes and security patches.
 **Not supported** - We are no longer supporting this version, please update to a more recent release.
