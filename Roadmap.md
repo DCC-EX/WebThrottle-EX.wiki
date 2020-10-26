@@ -5,10 +5,13 @@
 | ------- | ------ | ------ |
 | 1.1.0 | Emulator | Released |
 | 1.2.0 | Responses for emulator | In Development (`master`)|
+| N/K | Themes | In Development (`master`)|
+| N/K | More throttle options |  In Development (`master`)|
 | N/K | Settings page| Proposed |
 | N/K | Turnouts | Proposed |
 
-Feature you want not listed here? Tell us! Simply create a GitHub issue telling us what you want and we will endeavour to make it happen!
+
+Feature you want not listed here? Tell us! Simply create a GitHub issue telling us what you want and we will endeavor to make it happen!
 
 **Note:** This roadmap is subject to change at any given time. Just because a feature is listed here, it doesn't mean it will ever make it into the software, especially if it is listed as *Proposed*.
 
@@ -16,7 +19,7 @@ Feature you want not listed here? Tell us! Simply create a GitHub issue telling 
 **Released** - This feature is included in a mainstream release.  
 **Prerelease** - This feature is currently at the prerelease stage.  
 **In Development** - This feature is currently being worked on by one of the team. The branch this change is being made on is in brackets.  
-**Planned** - This feature is sheduled for release under this version number.  
+**Planned** - This feature is scheduled for release under this version number.  
 **Proposed** - This feature has been suggested by an issue or one of the team.
 
 ## Releases
