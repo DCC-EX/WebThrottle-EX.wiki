@@ -1,14 +1,15 @@
 # Roadmap for exWebThrottle
 **Note:** We are still working on the roadmap as a team, so this is very likely to change soon. Please check back later for more information on the future of exWebThrottle.
 ## Upcoming changes
-| Version | Change | Status |
-| ------- | ------ | ------ |
-| 1.1.0 | Emulator | Released |
-| 1.2.0 | Responses for emulator | In Development (`master`)|
-| N/K | Themes | In Development (`master`)|
-| N/K | More throttle options |  In Development (`master`)|
-| N/K | Settings page| Proposed |
-| N/K | Turnouts | Proposed |
+| Version | Change | Status | Issue Link |
+| ------- | ------ | ------ | ---------- |
+| 1.2.0 | Responses for emulator | Released |
+| 1.2.0 | Themes | Released |
+| 1.2.0 | More throttle options | Released |
+| N/K | Settings page| Proposed | [#14](https://github.com/DCC-EX/exWebThrottle/issues/14)
+| N/K | Turnouts | Proposed | 
+| N/K | New way to switch active cab | Proposed | [#16](https://github.com/DCC-EX/exWebThrottle/issues/16)
+| N/K | TrainLink Integration | Proposed |
 
 
 Feature you want not listed here? Tell us! Simply create a GitHub issue telling us what you want and we will endeavor to make it happen!
@@ -25,8 +26,9 @@ Feature you want not listed here? Tell us! Simply create a GitHub issue telling 
 ## Releases
 | Version | Change | Status |
 | ------- | ------ | ------ |
-| 1.0.0 | First release | Not Supported |
-| 1.1.0 | Emulator | Full support
+| 1.0.0 | First release | Not supported |
+| 1.1.0 | Emulator | not supported |
+| 1.2.0 | Themes | Full support |
 
 ### Key:
 **Full support** - As this is the most recent release, we will be issuing bugfixes, security patches and minor feature updates.  
