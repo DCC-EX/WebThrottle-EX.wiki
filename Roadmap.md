@@ -6,9 +6,10 @@
 | 1.2.0 | Responses for emulator | Released |
 | 1.2.0 | Themes | Released |
 | 1.2.0 | More throttle options | Released |
-| 1.3.0 | Settings page| In Development (`unified-settings`) | [#14](https://github.com/DCC-EX/exWebThrottle/issues/14) |
-| 1.3.0 | New way to switch active cab | In Development (`Webthrottle-Mani`) | [#16](https://github.com/DCC-EX/exWebThrottle/issues/16) |
-| N/K | Turnouts | Planned | 
+| 1.3.0 | Settings page| In Development (`Master`) | [#14](https://github.com/DCC-EX/exWebThrottle/issues/14) |
+| 1.3.0 | New way to switch active cab | In Development (`Master`) | [#16](https://github.com/DCC-EX/exWebThrottle/issues/16) |
+| 1.3.0 | Emergency Stop | In Development (`Master`) |[#38](https://github.com/DCC-EX/exWebThrottle/issues/38) | 
+| 1.4.0 | Turnouts | Planned | 
 | N/K | TrainLink Integration | Proposed | [#26](https://github.com/DCC-EX/exWebThrottle/issues/26) |
 
 
