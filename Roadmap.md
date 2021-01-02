@@ -1,15 +1,15 @@
-# Roadmap for exWebThrottle
-**Note:** We are still working on the roadmap as a team, so this is very likely to change soon. Please check back later for more information on the future of exWebThrottle.
+# Roadmap for WebThrottle-EX
+**Note:** We are still working on the roadmap as a team, so this is very likely to change soon. Please check back later for more information on the future of WebThrottle-EX.
 ## Upcoming changes
 | Version | Change | Status | Issue Link |
 | ------- | ------ | ------ | ---------- |
-| 1.2.0 | Responses for emulator | Released |
-| 1.2.0 | Themes | Released |
-| 1.2.0 | More throttle options | Released |
-| 1.3.0 | Settings page| In Development (`Master`) | [#14](https://github.com/DCC-EX/exWebThrottle/issues/14) |
-| 1.3.0 | New way to switch active cab | In Development (`Master`) | [#16](https://github.com/DCC-EX/exWebThrottle/issues/16) |
-| 1.3.0 | Emergency Stop | In Development (`Master`) |[#38](https://github.com/DCC-EX/exWebThrottle/issues/38) | 
-| 1.4.0 | Turnouts | Planned | 
+| 1.3.0 | Settings page| Released | [#14](https://github.com/DCC-EX/exWebThrottle/issues/14) |
+| 1.3.0 | New way to switch active cab | Released | [#16](https://github.com/DCC-EX/exWebThrottle/issues/16) |
+| 1.3.0 | Emergency Stop | Released |[#38](https://github.com/DCC-EX/exWebThrottle/issues/38) | 
+| 1.4.0 | Turnouts | Planned | [#43](https://github.com/DCC-EX/WebThrottle-EX/issues/43)
+| N/K | CV Programming | Proposed | [#48](https://github.com/DCC-EX/WebThrottle-EX/issues/48)
+| N/K | WiThrottle Support | Proposed | [#41](https://github.com/DCC-EX/WebThrottle-EX/issues/41)
+| N/K | Support for Non-Chromium browsers | Proposed | [#42](https://github.com/DCC-EX/WebThrottle-EX/issues/42)
 | N/K | TrainLink Integration | Proposed | [#26](https://github.com/DCC-EX/exWebThrottle/issues/26) |
 
 
@@ -28,8 +28,10 @@ Feature you want not listed here? Tell us! Simply create a GitHub issue telling 
 | Version | Change | Status |
 | ------- | ------ | ------ |
 | 1.0.0 | First release | Not supported |
-| 1.1.0 | Emulator | not supported |
-| 1.2.0 | Themes | Full support |
+| 1.1.0 | Emulator | Not supported |
+| 1.2.0 | Themes | Not support |
+| 1.3.0 | Unified Settings | Not Supported |
+| 1.3.1 | Debug console fix | Full support |
 
 ### Key:
 **Full support** - As this is the most recent release, we will be issuing bugfixes, security patches and minor feature updates.  
