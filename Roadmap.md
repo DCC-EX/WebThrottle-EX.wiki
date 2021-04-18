@@ -15,7 +15,7 @@
 
 Feature you want not listed here? Tell us! Simply create a GitHub issue telling us what you want and we will endeavor to make it happen!
 
-**Note:** This roadmap is subject to change at any given time. Just because a feature is listed here, it doesn't mean it will ever make it into the software, especially if it is listed as *Proposed*. Equally, *Planned* features may take time to arrive as we have other priorities, or we are waiting for 
+**Note:** This roadmap is subject to change at any given time. Just because a feature is listed here, it doesn't mean it will ever make it into the software, especially if it is listed as *Proposed*. Equally, *Planned* features may take time to arrive as we have other priorities, or we are waiting for dependancies to be updated.
 
 ### Key:
 **Released** - This feature is included in a mainstream release.  
