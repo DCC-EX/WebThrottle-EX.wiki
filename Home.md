@@ -1,3 +1,3 @@
-Welcome to the exWebThrottle wiki!
+Welcome to the WebThrottle-EX wiki!
 
 **Coming Soon!**
